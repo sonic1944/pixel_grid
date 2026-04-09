@@ -1,5 +1,5 @@
 import React from "react";
-import "./Toolbar.css";
+import "../styles/Toolbar.css";
 
 const Toolbar = ({ selectedColor, setSelectedColor }) => {
   const colors = [

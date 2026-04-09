@@ -1,5 +1,5 @@
 import React from "react";
-import "./PixelGrid.css";
+import "../styles/PixelGrid.css";
 
 const PixelGrid = ({ grid, updateColor }) => {
   return (
