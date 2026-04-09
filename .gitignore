@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Server files
+.pixelgrid.db
+database/pixelgrid.db
+.env
